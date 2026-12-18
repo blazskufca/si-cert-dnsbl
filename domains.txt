@@ -410,6 +410,7 @@ documentation.contains.life
 dolvax.casa
 domenca.magniflex.ro
 domenca.spofex.de
+download.schema-core.cloud
 dpd-si.com
 dpd-si.website
 dpd-slovenia.owebb.shop
@@ -897,6 +898,7 @@ hse-info-help.com
 hse-si.com
 hse-sl.com
 hse-uradni-portal.site
+https-otpbanka-si.issl.im
 hugograas.com.ar
 huweb.info
 hvarnost.com
@@ -928,7 +930,6 @@ infurhsbe.online
 ingenesis.es
 inkbm.com
 inlethold.rcainmobiliaria.com.ar
-innovation.becoming-group.com
 instantgiftz.com
 int-skupina.com
 interactivebrokers-home.com
@@ -944,7 +945,6 @@ isp-in.com
 isp-lj.com
 isp-po.com
 isshin.jp
-issl.im
 its-it.negarazmayesh.com
 jamezjamescp.site
 jaytechomes.com
@@ -1113,7 +1113,6 @@ mydomain-secure.com
 myengie.ro-energiecompensata.icu
 mygls-order.si
 mypost.mmkbk.online
-mytriglav.dtdns.org
 myweeteepee.co.uk
 n-ickel.com
 nailstrip.co.uk
@@ -1280,7 +1279,7 @@ pollich.meikomail.com
 pomi.digital
 porcelltoursperu.com
 posljipaket.me
-poslovni-1l9t-bankanetcom.digitalno-si.com
+poslovni-1i2e-bankanetcom.digitalno-si.com
 poslovni-db.com
 poslovni-o.com
 poslovni24ur.com
@@ -1485,7 +1484,6 @@ sated.es
 sawayn.fitado.de
 sbche.com
 schaden.rother-bremen.de
-schema-core.cloud
 scintillating.vip
 scorp251.net
 secure-viewer.vu
@@ -1647,6 +1645,7 @@ viscachani.cl
 vishwagrafoundation.org
 vlaofficial.com
 vll13.icu
+voeux2023.becoming-group.com
 voguedevelopers.com
 voiceofthechurch.org
 vrijedovana.com
@@ -1701,6 +1700,7 @@ www.agreementdocspreview.com
 www.alisfortes.com
 www.appleweb.sk
 www.applynowrequired.click
+www.bttsnaver.com
 www.cloudfileportal.com
 www.copefi.com
 www.downloadnationalrecommenddevice.autos
