@@ -75,10 +75,8 @@ animal-eng.info
 antichecivilta.it
 antiscreen.com.tr
 aob.terminmail.de
-api-2l343l49q.securedocumenttransferportalpanel.my
 api-6y1dwzzk6.hsfreshsystem.online
 api-7w73lhskb.jhondoesbest.biz
-api-jic887brd.d0csrsvpnow.digital
 app.trueqrcode.com
 arbitbay.com
 arcadia-home.co.za
@@ -360,6 +358,7 @@ csa-architecst.com
 csaerst853-ygfaev434.tecchein.cam
 customjacketmaker.com
 custompolicevehicles.com
+d0csrsvpnow.digital
 daftshark.autos
 datesoases.com
 davis.birgit-schoenle.de
@@ -399,7 +398,6 @@ documentation.contains.life
 dolvax.casa
 domenca.magniflex.ro
 domenca.spofex.de
-download.schema-core.cloud
 dpd-si.com
 dpd-si.website
 dpd-slovenia.owebb.shop
@@ -435,6 +433,7 @@ eco-sadina.shop
 ecomakesworth.com
 edavki-si.com
 edavkidurs-davek.sbs
+educationkeeda.info
 eilativ.com
 ejb4f2dynr.acide-boswellique.com
 elandonlinestore.com
@@ -708,6 +707,7 @@ glssleu.com
 glssli.com
 glsslj.com
 glsxsgsca.cam
+gmail.nhyutreorea.com
 gorenjskasvetilnik.pro
 gosell.ro
 gov-cenik.com
@@ -803,7 +803,6 @@ greymillcapital.com
 groupepotentielillimite.com
 growverity.com
 grupocedva.mx
-gs0cl78hu5.nhyutreorea.com
 gubancsi.onlineprecisionhub.de
 guest-pend5250.com
 guest-stays4920.com
@@ -883,7 +882,6 @@ hse-info-help.com
 hse-si.com
 hse-sl.com
 hse-uradni-portal.site
-https-otpbanka-si.issl.im
 hugograas.com.ar
 huweb.info
 hvarnost.com
@@ -895,6 +893,7 @@ hzascita.com
 i-28loops.com
 i24.im
 icpgovfddg.online
+id-6651.com
 id21776.site
 id8164.com
 id890206.com
@@ -929,6 +928,7 @@ isp-in.com
 isp-lj.com
 isp-po.com
 isshin.jp
+issl.im
 its-it.negarazmayesh.com
 jamezjamescp.site
 jaytechomes.com
@@ -1017,7 +1017,6 @@ mail14.vumar.top
 mail15.jupitar.online
 mail88.exempler.top
 mailbox.njmssx.com
-maks.ai.flowjam.studio
 manage-subscriptions.com
 marinesmarvel.co
 markerlessar.com
@@ -1058,6 +1057,7 @@ mlcrosoft.si
 mobilecryptowallet.net
 mobilenlbid.com
 mogls.904901.com
+moj-telekom.click
 moj-telekom.help
 moj-telekom.live
 moj-telekom.online
@@ -1080,7 +1080,6 @@ monge.pl
 morningmate.com
 motedem.com
 mp-impianti.com
-mqkpnt.cswd.org
 mrbos88.com
 mrcltda.cl
 mrishimrcandeyenclave.com
@@ -1109,6 +1108,7 @@ nib-bh.click
 nib2026.com
 nietclix.tkburgers.com
 nievolaengenharia.com.br
+nika.ai.flowjam.studio
 njj.standard.us-east-1.oortstorages.com
 nkbm-otp1.com
 nkbm365.com
@@ -1189,6 +1189,7 @@ otp-mbank.live
 otp-mbanka-si.info
 otp-mbanka.help
 otp-mbanka.info
+otp-prijava.help
 otp-prijava.info
 otp-prijava.live
 otp-si.click
@@ -1261,7 +1262,7 @@ pollich.meikomail.com
 pomi.digital
 porcelltoursperu.com
 posljipaket.me
-poslovni-3f7d-bankanetcom.digitalno-si.com
+poslovni-8m1u-bankanetcom.digitalno-si.com
 poslovni-db.com
 poslovni-o.com
 poslovni24ur.com
@@ -1376,7 +1377,6 @@ reactivate-domain.ittco.cl
 reaktivacija-isps.com
 reala.store
 recovery-ledgersupport.com
-recsprht.educationkeeda.info
 rekona-auth.com
 rekona-varnost.com
 rekono-si.live
@@ -1412,10 +1412,12 @@ sated.es
 sawayn.fitado.de
 sbche.com
 schaden.rother-bremen.de
+schema-core.cloud
 scintillating.vip
 scorp251.net
 secure-docs.vu
 secure-viewer.vu
+securedocumenttransferportalpanel.my
 securewebmail.info
 security.schwab4.sbs
 serv-ntflix.com
@@ -1553,6 +1555,7 @@ uvoz-izvoz-posta-si.bijelise.nl
 uvoz-izvoz-posta-si.dblock-stefan.com
 v2527cxwhd.quicktrustdesign.de
 v3.newsmailservice.de
+v8pddbsiq05i.cswd.org
 vadum.com.ar
 valetravel.co.uk
 varna-povezava.com
