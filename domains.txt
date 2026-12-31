@@ -56,7 +56,6 @@ address.transparents.life
 address.wucitra.firm.in
 admspuserverification.drr.ac
 adon.xhn.cl
-adria50.com
 adriatrades.com
 ads-support-manager.art
 aeronacraft.com
@@ -79,6 +78,7 @@ antiscreen.com.tr
 aob.terminmail.de
 api-7w73lhskb.jhondoesbest.biz
 app.trueqrcode.com
+appzone.adria50.com
 arbitbay.com
 arcadia-home.co.za
 archidata.org
@@ -127,6 +127,7 @@ benmoussadattes.com
 bennson.co
 bintesa-go.com
 bintesa-in.com
+bintesa-kapital.com
 bintesa-kp.com
 bintesa-prihodnost.com
 bintesa-racun.com
@@ -150,6 +151,7 @@ bolha-si.in27482818.com
 bolha.28771.sale
 bolha.4093039.info
 bolha.512885.click
+bolha.590429.help
 bolha.6352.click
 bolha.8637840983.info
 bolha.961015.click
@@ -272,7 +274,6 @@ bolha.receivev.com
 bolha.receivsfund.com
 bolha.receviedr.com
 bolha.recpay.top
-bolha.rest
 bolha.s1f3.com
 bolha.sellgoods2.com
 bolha.trustaio.buzz
@@ -498,7 +499,6 @@ fwodjkswjs.alexylalito.pe
 fyfr.naturdon.com
 gardocfalomisca.top
 gbkr-app.site
-gdx.io
 gedexamai.com
 geniiiigroup.com
 geniiligroup.com
@@ -558,6 +558,7 @@ gls-group.98295.live
 gls-group.983268.com
 gls-group.99978.shop
 gls-group.bih-delivery.live
+gls-group.bolha.rest
 gls-group.gls-grupservice.com
 gls-group.id18917.info
 gls-group.id62862.info
@@ -656,7 +657,6 @@ gls.gls-sl.sbs
 gls.gronns.cfd
 gls.growds.cfd
 gls.gwdhs.help
-gls.id7182715.info
 gls.id910281.info
 gls.id9161.click
 gls.mom
@@ -707,6 +707,7 @@ glssleu.com
 glssli.com
 glsslj.com
 glsxsgsca.cam
+gmail.nhyutreorea.com
 gorenjskasvetilnik.pro
 gosell.ro
 gov-cenik.com
@@ -802,7 +803,6 @@ greymillcapital.com
 groupepotentielillimite.com
 growverity.com
 grupocedva.mx
-gs0cl78hu5.nhyutreorea.com
 gubancsi.onlineprecisionhub.de
 guest-pend5250.com
 guest-stays4920.com
@@ -819,7 +819,6 @@ h6.oxbzat4.club
 ha-cert.com
 ha-dp.net
 hal-ca.com
-hal-cert.net
 hal-e.net
 hal-kap.com
 hal-si.com
@@ -882,6 +881,7 @@ hse-si.com
 hse-sl.com
 hse-uradni-portal.site
 hsfreshsystem.online
+https-otpbanka-si.issl.im
 hugograas.com.ar
 huweb.info
 hvarnost.com
@@ -913,6 +913,7 @@ infurhsbe.online
 ingenesis.es
 inkbm.com
 inlethold.rcainmobiliaria.com.ar
+innovation.becoming-group.com
 instantgiftz.com
 int-skupina.com
 interactivebrokers-home.com
@@ -927,7 +928,6 @@ isp-in.com
 isp-lj.com
 isp-po.com
 isshin.jp
-issl.im
 its-it.negarazmayesh.com
 jamezjamescp.site
 jaytechomes.com
@@ -1017,6 +1017,7 @@ mail14.vumar.top
 mail15.jupitar.online
 mail88.exempler.top
 mailbox.njmssx.com
+maks.ai.flowjam.studio
 manage-subscriptions.com
 marinesmarvel.co
 markerlessar.com
@@ -1024,6 +1025,7 @@ marlenestokes.com
 maronlepos-helamanger-autodah.myiqsolutions.com
 masazehenrieta.sk
 masumtraders.com
+mbank-net.help
 mbank-net.info
 mbank-net.online
 mbank-otp.cfd
@@ -1081,6 +1083,7 @@ monge.pl
 morningmate.com
 motedem.com
 mp-impianti.com
+mqkpnt.cswd.org
 mrbos88.com
 mrcltda.cl
 mrishimrcandeyenclave.com
@@ -1109,7 +1112,6 @@ nib-bh.click
 nib2026.com
 nietclix.tkburgers.com
 nievolaengenharia.com.br
-nika.ai.flowjam.studio
 njj.standard.us-east-1.oortstorages.com
 nkbm-otp1.com
 nkbm365.com
@@ -1262,7 +1264,7 @@ pollich.meikomail.com
 pomi.digital
 porcelltoursperu.com
 posljipaket.me
-poslovni-7c3u-bankanetcom.digitalno-si.com
+poslovni-0v5a-bankanetcom.digitalno-si.com
 poslovni-db.com
 poslovni-o.com
 poslovni24ur.com
@@ -1555,7 +1557,6 @@ uvoz-izvoz-posta-si.bijelise.nl
 uvoz-izvoz-posta-si.dblock-stefan.com
 v2527cxwhd.quicktrustdesign.de
 v3.newsmailservice.de
-v8pddbsiq05i.cswd.org
 vadum.com.ar
 valetravel.co.uk
 varna-povezava.com
@@ -1573,7 +1574,6 @@ vishwagrafoundation.org
 vitionas.com
 vlaofficial.com
 vll13.icu
-voeux2023.becoming-group.com
 voguedevelopers.com
 voiceofthechurch.org
 vrijedovana.com
